@@ -1,0 +1,10 @@
+{
+  "name": "sokpah-ide",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspaces run dev"
+  }
+}
